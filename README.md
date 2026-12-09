@@ -1,16 +1,20 @@
-# Games(CDPR)_2026 — Миры CD PROJEKT RED
+# Миры CD PROJEKT RED
 
-Учебный проект по разделам 3–4 пособия. Основа — именно сайт из
-[AIP_lectures, ветка task](https://github.com/VestaElam/AIP_lectures/tree/task)
-Автор дизайна [Electric Xtra / TemplateMo](https://templatemo.com/tm-596-electric-xtra)
-указан в подвале исходного сайта.
+Учебный фанатский сайт об играх CD PROJEKT RED: вселенные «Ведьмака» и Cyberpunk, каталог шести игр и дополнений, галерея и фильтры.
+Основа — [AIP_lectures, ветка task](https://github.com/VestaElam/AIP_lectures/tree/task). Проект развивается от Express/EJS до MongoDB, сессий и регистрации игроков.
 
-## Запуск
+**Эта ветка:** `10_7` — пункт 10.7. Выход из профиля с удалением сессии.
+
+**Полная версия:** [`10_8`](https://github.com/VestaElam/Games-CDPR-_2026/tree/10_8). Всего 29 веток, по одной на подпункт пособия; `main` соответствует пункту 4.1.
+
+**Запуск из папки проекта** при работающей локальной MongoDB:
 
 ```powershell
 npm ci
+node seedCDPRGames.js
 npm start
 ```
 
-Открыть http://localhost:3000/. Для другого порта: `$env:PORT = '3100'`.
+Открыть [сайт](http://127.0.0.1:3000/). Остановка — `Ctrl+C`.
 
+[Все этапы и проверки](https://github.com/VestaElam/Games-CDPR-_2026/blob/10_8/docs/requirements.md). Дизайн — [Electric Xtra / TemplateMo](https://templatemo.com/tm-596-electric-xtra); игры и изображения принадлежат их правообладателям.
